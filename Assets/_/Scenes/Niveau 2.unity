@@ -42989,6 +42989,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1941556664}
   - component: {fileID: 1941556663}
+  - component: {fileID: 1941556665}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -43026,6 +43027,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1941556665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1941556662}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03c6cfbd42de12a4fb6aaddb58272299, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CursorLock
 --- !u!1 &1945680566
 GameObject:
   m_ObjectHideFlags: 0

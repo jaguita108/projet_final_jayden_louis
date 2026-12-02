@@ -31,5 +31,8 @@ Jean-François Cartier
 ### OUTILS
 Unity · Starter Assets · CES
 
+### Modèle 3D Maya
+Jayden Louis
+
 ### POLICE
 Cinzel

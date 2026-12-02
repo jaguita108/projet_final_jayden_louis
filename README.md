@@ -14,6 +14,7 @@ Tu incarnes un chevalier qui traverse trois niveaux, bat des ennemis et affronte
 - Attaque : clic gauche
 - Saut : Barre d'espace
 - Sprint : Shift gauche
+
   
 ## Crédits:
 ### VISUELS

@@ -16,12 +16,12 @@ Tu incarnes un chevalier qui traverse trois niveaux, bat des ennemis et affronte
 - Sprint : Shift gauche
 
 
-## Crédits:
+## Crédits
 ### VISUELS
 Synty Studios
 
 ### SONS ET MUSIQUES
-Pixabay: DRAGON-STUDIO, u_98a917e4i7, sectionsound, Emand_Edroff | Freesound:Migfus20 | Itch.io: Atelier Magicae
+Pixabay: DRAGON-STUDIO, u_98a917e4i7, sectionsound, Emand_Edroff | Freesound: Migfus20 | Itch.io: Atelier Magicae
 
 ### ANIMATIONS
 Mixamo

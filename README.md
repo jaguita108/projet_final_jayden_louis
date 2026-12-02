@@ -16,11 +16,20 @@ Tu incarnes un chevalier qui traverse trois niveaux, bat des ennemis et affronte
 - Sprint : Shift gauche
   
 ## Crédits:
-VISUELS                        SONS ET MUSIQUES
-Synty Studios                  Pixabay: DRAGON-STUDIO, u_98a917e4i7 | Freesound:Migfus20 | Itch.io: Atelier Magicae
+### VISUELS
+Synty Studios
 
-ANIMATIONS                     COLLIDER EVENT SYSTEM
-Mixamo                         Jean-François Cartier
+### SONS ET MUSIQUES
+Pixabay: DRAGON-STUDIO, u_98a917e4i7 | Freesound:Migfus20 | Itch.io: Atelier Magicae
 
-POLICE                         OUTILS
-                               Unity · Starter Assets · CES
+### ANIMATIONS
+Mixamo
+
+### COLLIDER EVENT SYSTEM
+Jean-François Cartier
+
+### OUTILS
+Unity · Starter Assets · CES
+
+### POLICE
+Cinzel

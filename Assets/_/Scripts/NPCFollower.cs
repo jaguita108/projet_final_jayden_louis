@@ -107,6 +107,8 @@ public class NPCFollower : MonoBehaviour
     // Le PNJ court seulement en poursuite, et seulement si Run When Chasing est coché
     private bool Running => Chasing && runWhenChasing;
 
+    public float DetectionRadius => detectionRadius;
+
     private void Awake()
     {
         agent = GetComponent<NavMeshAgent>();

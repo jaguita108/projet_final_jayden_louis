@@ -1,9 +1,13 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class EnemyBeacon : MonoBehaviour
 {
     [Tooltip("Hauteur du centre du pilier (la moitié de sa hauteur totale)")]
     [SerializeField] private float height = 10f;
+
+    [Tooltip("Nom exact de la seule scène où le beacon doit apparaître")]
+    [SerializeField] private string onlyInScene = "Niveau 2";
 
     private NPCFollower follower;
     private Transform enemy;
@@ -11,7 +15,13 @@ public class EnemyBeacon : MonoBehaviour
 
     private void Awake()
     {
-        // L'ennemi est le parent de ce pilier
+        // Hors du niveau choisi, le pilier est caché dès le départ
+        if (SceneManager.GetActiveScene().name != onlyInScene)
+        {
+            gameObject.SetActive(false);
+            return;
+        }
+
         follower = GetComponentInParent<NPCFollower>();
         if (follower == null)
         {
@@ -34,10 +44,8 @@ public class EnemyBeacon : MonoBehaviour
 
     private void LateUpdate()
     {
-        // Le pilier reste au-dessus de l'ennemi, bien droit
         transform.SetPositionAndRotation(enemy.position + Vector3.up * height, Quaternion.identity);
 
-        // Retiré pour de bon quand le joueur entre dans la zone de détection
         if (player != null &&
             Vector3.Distance(enemy.position, player.position) <= follower.DetectionRadius)
             Hide();

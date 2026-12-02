@@ -1,7 +1,7 @@
-Jayden Louis
-Interactivité ludique | 2026
-Techniques d'intégration multimédias
-Collège Montmorency
+Jayden Louis  
+Interactivité ludique | 2026  
+Techniques d'intégration multimédias  
+Collège Montmorency  
 
 # L'artéfact oublié
 

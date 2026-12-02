@@ -1,5 +1,5 @@
 Jayden Louis
-Intéractivité ludique | 2026
+Interactivité ludique | 2026
 Techniques d'intégration multimédias
 Collège Montmorency
 

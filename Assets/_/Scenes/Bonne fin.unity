@@ -487,7 +487,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 822216215}
         m_TargetAssemblyTypeName: GameOver, Assembly-CSharp
-        m_MethodName: RestartGame
+        m_MethodName: RestartFromStart
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -960,7 +960,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5305fe1f9f677444d9f170f8fad65246, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  gameSceneName: Niveau 1
+  gameSceneName: Accueil
 --- !u!4 &1251167196
 Transform:
   m_ObjectHideFlags: 0

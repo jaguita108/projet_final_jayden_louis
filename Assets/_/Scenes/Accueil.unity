@@ -3205,11 +3205,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 1189211959133398108, guid: 985a65a41f7a7c84fb2a1a4c65fdff4b, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: d9ab9daf060438b478f45c317de289ca, type: 3}
+  m_Resource: {fileID: 8300000, guid: 60323e369294b7c4098793f70bd63efd, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0

@@ -11,6 +11,16 @@ public class GameOver : MonoBehaviour
     public void RestartGame()
     {
         Time.timeScale = 1f;
+
+        // Recommence le niveau où le joueur est mort, ou le niveau 1 si on ne le connaît pas
+        string target = string.IsNullOrEmpty(LevelTracker.LastLevel) ? gameSceneName : LevelTracker.LastLevel;
+        SceneManager.LoadScene(target);
+    }
+
+    // Pour l'écran de fin : on repart toujours du début
+    public void RestartFromStart()
+    {
+        Time.timeScale = 1f;
         SceneManager.LoadScene(gameSceneName);
     }
 

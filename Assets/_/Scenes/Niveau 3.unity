@@ -3922,6 +3922,7 @@ GameObject:
   - component: {fileID: 286752940}
   - component: {fileID: 286752939}
   - component: {fileID: 286752941}
+  - component: {fileID: 286752942}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -3971,6 +3972,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03c6cfbd42de12a4fb6aaddb58272299, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CursorLock
+--- !u!114 &286752942
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 286752938}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c556ebb20cdba764d9af4d08f88f3f7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelTracker
 --- !u!4 &288020596 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 446930, guid: 77ad9661321c6e84280c8fbe32492c06, type: 3}
@@ -29340,11 +29353,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 1189211959133398108, guid: 985a65a41f7a7c84fb2a1a4c65fdff4b, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: d9ab9daf060438b478f45c317de289ca, type: 3}
+  m_Resource: {fileID: 8300000, guid: 60323e369294b7c4098793f70bd63efd, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0

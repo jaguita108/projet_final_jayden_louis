@@ -35,7 +35,7 @@ Synty Studios (Polygon Knights, Polygon Adventure)
 (Migfus20:Fantasy Background Music (Loop) "Musique d'ambiance")  
 
 #### Itch.io 
-(Atelier Magicae: Be Not Afraid UI/Menu SFX "Son de mort, et de boutons de clic")
+(Atelier Magicae: Be Not Afraid UI/Menu SFX "Son de mort et de boutons de clic")
 
 ### ANIMATIONS
 Mixamo

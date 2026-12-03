@@ -22,10 +22,14 @@ Synty Studios (Polygon Knights, Polygon Adventure)
 
 ### SONS ET MUSIQUES
 #### Pixabay
-(DRAGON-STUDIO: Sword Slice, Sword Slice 2, Violent Sword Slice, Violent Sword Slice (2), Violent Sword Slice 2. "Sons d'épée et d'impact")  
+(DRAGON-STUDIO: Sword Slice, Sword Slice 2, Violent Sword Slice, Violent Sword Slice (2), Violent Sword Slice 2. "Sons d'épée et d'impact")
+
 (u_98a917e4i7: Boss Fight Ahh Music "Musique pour les combats de boss")  
+
 (sectionsound: Portcullis Close "Son pour la grille qui s'ouvre")  
+
 (Emand_Edroff: - Victory Bell Success Fanfare "Son de victoire")  
+
 Freesound (Migfus20:Fantasy Background Music (Loop)"Musique d'ambiance") | Itch.io: Atelier Magicae
 
 ### ANIMATIONS

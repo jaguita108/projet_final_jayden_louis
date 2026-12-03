@@ -30,7 +30,12 @@ Synty Studios (Polygon Knights, Polygon Adventure)
 
 (Emand_Edroff: - Victory Bell Success Fanfare "Son de victoire")  
 
-Freesound (Migfus20:Fantasy Background Music (Loop)"Musique d'ambiance") | Itch.io: Atelier Magicae
+
+#### Freesound 
+(Migfus20:Fantasy Background Music (Loop) "Musique d'ambiance")  
+
+#### Itch.io 
+(Atelier Magicae: Be Not Afraid UI/Menu SFX "Son de mort, et de boutons de clic")
 
 ### ANIMATIONS
 Mixamo

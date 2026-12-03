@@ -22,32 +22,33 @@ Synty Studios (Polygon Knights, Polygon Adventure)
 
 ### SONS ET MUSIQUES
 #### Pixabay
-(DRAGON-STUDIO: Sword Slice, Sword Slice 2, Violent Sword Slice, Violent Sword Slice (2), Violent Sword Slice 2. "Sons d'épée et d'impact")
+(DRAGON-STUDIO: Sword Slice:https://pixabay.com/sound-effects/film-special-effects-sword-slice-393847/, Sword Slice 2: https://pixabay.com/sound-effects/film-special-effects-sword-slice-2-393845/, Violent Sword Slice: https://pixabay.com/sound-effects/film-special-effects-violent-sword-slice-393839/, Violent Sword Slice (2): https://pixabay.com/sound-effects/film-special-effects-violent-sword-slice-393848/, Violent Sword Slice 2:. "Sons d'épée et d'impact")
 
-(u_98a917e4i7: Boss Fight Ahh Music "Musique pour les combats de boss")  
+(u_98a917e4i7: Boss Fight Ahh Music: https://pixabay.com/sound-effects/musical-boss-fight-ahh-music-490611/ "Musique pour les combats de boss")  
 
-(sectionsound: Portcullis Close "Son pour la grille qui s'ouvre")  
+(sectionsound: Portcullis Close: https://pixabay.com/sound-effects/film-special-effects-portcullis-close-143941/ "Son pour la grille qui s'ouvre")  
 
-(Emand_Edroff: - Victory Bell Success Fanfare "Son de victoire")  
+(Emand_Edroff: - Victory Bell Success Fanfare: https://pixabay.com/sound-effects/musical-victory-bell-success-fanfare-576275/ "Son de victoire")  
 
 
 #### Freesound 
-(Migfus20:Fantasy Background Music (Loop) "Musique d'ambiance")  
+(Migfus20: Fantasy Background Music (Loop): https://freesound.org/people/Migfus20/sounds/561394/ "Musique d'ambiance")  
 
 #### Itch.io 
-(Atelier Magicae: Be Not Afraid UI/Menu SFX "Son de mort et de boutons de clic")
+(Atelier Magicae: Be Not Afraid UI/Menu SFX: https://ateliermagicae.itch.io/be-not-afraid-uimenu-sfx "Son de mort et de boutons de clic")
 
 ### ANIMATIONS
 Mixamo
 
+
 ### COLLIDER EVENT SYSTEM
-Jean-François Cartier
+Jean-François Cartier https://github.com/jfcmontmorency/collider-event-system.git
 
 ### OUTILS
 Unity · Starter Assets · CES
 
-### Modèle 3D Maya
+### MODÈLE 3D MAYA
 Jayden Louis
 
 ### POLICE
-Cinzel
+Cinzel - Natanael Gama

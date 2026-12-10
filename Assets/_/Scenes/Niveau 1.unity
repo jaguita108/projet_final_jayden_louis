@@ -4614,6 +4614,7 @@ GameObject:
   - component: {fileID: 230546619}
   - component: {fileID: 230546621}
   - component: {fileID: 230546622}
+  - component: {fileID: 230546623}
   m_Layer: 0
   m_Name: NavMesh Modifier
   m_TagString: Untagged
@@ -4685,6 +4686,23 @@ MonoBehaviour:
   m_SerializedVersion: 0
   m_Size: {x: 23.386137, y: 9.957041, z: 7.0814056}
   m_Center: {x: -9.6930685, y: -12.955544, z: 84.41769}
+  m_Area: 1
+  m_AffectedAgents: ffffffff
+--- !u!114 &230546623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 230546618}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35e95dc5ff2b64380880dd7ac5922847, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifierVolume
+  m_SerializedVersion: 0
+  m_Size: {x: 11.441887, y: 3.5986977, z: 2.4190521}
+  m_Center: {x: 0.4396906, y: 0.70065117, z: 34.002747}
   m_Area: 1
   m_AffectedAgents: ffffffff
 --- !u!4 &230683647 stripped
